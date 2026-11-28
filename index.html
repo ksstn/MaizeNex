@@ -5,106 +5,41 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description"
-    content="MaizeNex is a smart mobile app that detects nutrient deficiencies in corn leaves and recommends fertilizer solutions.">
+    content="MaizeNex is a mobile decision support system that helps corn farmers identify nutrient deficiencies and receive fertilizer recommendations.">
   <meta name="theme-color" content="#0a2013">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap"
     rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Favicon and CSS -->
   <link rel="icon" href="assets/logo.png" type="image/png">
-  <title>MaizeNex</title>
   <link rel="stylesheet" href="css/styles.css">
+
+  <title>MaizeNex</title>
 </head>
 
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="logo" viewBox="0 0 64 64">
-      <path d="M32 60C14 58 4 44 6 28c12 0 22 8 26 32z" fill="#2f7a3f" />
-      <path d="M32 60c18-2 28-16 26-32-12 0-22 8-26 32z" fill="#3f8d45" />
-      <path d="M32 58C26 46 24 36 32 28c8 8 6 18 0 30z" fill="#8cc152" />
-      <ellipse cx="32" cy="22" rx="9" ry="17" fill="#f0b429" />
-      <path d="M26 12h12M25 18h14M25 24h14M26 30h12M32 6v32M28.5 8v28M35.5 8v28" stroke="#b97f0d" stroke-width="1.2"
-        fill="none" />
-    </symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M12 21v-9M12 12C12 7 8 5 4 5c0 5 3 7 8 7zM12 14c0-4 3-6 7-6 0 4-3 6-7 6z" />
-    </symbol>
-    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M8 15h8" />
-    </symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="9" cy="9" r="3.5" />
-      <path d="M9 2v1.5M2.5 9H4M4.4 4.4l1 1M15 18H8a3.5 3.5 0 010-7 5 5 0 019.5 1A3 3 0 0117 18z" />
-    </symbol>
-    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M12 6c-2-1.5-5-2-9-2v14c4 0 7 .5 9 2 2-1.5 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14" />
-    </symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
-    </symbol>
-    <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M4 8h3l2-3h6l2 3h3v11H4z" />
-      <circle cx="12" cy="13" r="3.5" />
-    </symbol>
-    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-      stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="11" cy="11" r="7" />
-      <path d="M20 20l-4-4" />
-    </symbol>
-    <symbol id="i-bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M5 20v-6M12 20V6M19 20v-10" />
-    </symbol>
-    <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z" />
-    </symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M5 12.5l4.5 4.5L19 7.5" />
-    </symbol>
-    <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-      stroke-linejoin="round">
-      <path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" />
-    </symbol>
-    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="9" cy="8" r="3.5" />
-      <path
-        d="M2.500 20c0-3.500 3-5 6.500-5s6.500 1.500 6.500 5M16 4.500a3.500 3.500 0 010 7M18 15c2 .6 3.500 2 3.500 5" />
-    </symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M12 7v5l3.500 2" />
-    </symbol>
-    <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M9.500 9.500a2.500 2.500 0 114 2c-.9.600-1.500 1-1.500 2M12 17h.01" />
-    </symbol>
-    <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-      stroke-linejoin="round">
-      <rect x="5" y="4" width="14" height="17" rx="2" />
-      <path d="M9 4V3h6v1M9 11h6M9 15h6" />
-    </symbol>
-  </svg>
 
+  <!-- Header -->
   <header>
     <div class="wrap nav">
-      <a href="#home" class="brand" aria-label="MaizeNex"><img class="brand-img" src="assets/full_logo.png"
-          alt="MaizeNex" width="180" height="44" onerror="this.parentNode.classList.add('nologo');this.remove()"><span
-          class="brand-fallback"><svg>
-            <use href="#logo" />
-          </svg>MaizeNex</span></a>
+
+      <a href="#home" class="brand" aria-label="MaizeNex">
+        <img class="brand-img" src="assets/full_logo.png" alt="MaizeNex" width="180" height="44"
+          onerror="this.parentNode.classList.add('nologo');this.remove()">
+        <span class="brand-fallback">
+          <i class="bi bi-flower1"></i>
+          MaizeNex
+        </span>
+      </a>
+
       <nav class="links" id="links" aria-label="Main">
         <a href="#home" class="on">Home</a>
         <a href="#about">About</a>
@@ -113,229 +48,323 @@
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
+
       <div class="tools">
-        <a class="btn btn-gold" href="assets/MAIZENEX.apk" download><svg width="18" height="18">
-            <use href="#i-down" />
-          </svg><span>Download App</span></a>
-        <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"
-          aria-controls="links"><span></span></button>
+        <a class="btn btn-gold" href="assets/MAIZENEX.apk" download>
+          <i class="bi bi-download"></i>
+          <span>Download App</span>
+        </a>
+
+        <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links">
+          <span></span>
+        </button>
       </div>
+
     </div>
   </header>
 
   <main>
+
+    <!-- Hero Section -->
     <section class="hero" id="home">
       <div class="hero-video" aria-hidden="true">
         <video autoplay muted loop playsinline preload="auto">
           <source src="assets/corn_field_hero.mp4" type="video/mp4">
         </video>
       </div>
+
       <div class="wrap">
         <div>
           <h1>Healthier maize. Stronger harvest.</h1>
-          <p class="lead">A mobile decision support system that helps corn farmers identify nutrient deficiencies,
+
+          <p class="lead">
+            A mobile decision support system that helps corn farmers identify nutrient deficiencies,
             assess crop conditions, receive fertilizer and nutrient management recommendations, and access weather
-            updates and agricultural resources for better-informed farming decisions.</p>
+            updates and agricultural resources for better-informed farming decisions.
+          </p>
+
           <div class="dl">
-            <a class="btn btn-gold btn-lg" href="assets/MAIZENEX.apk" download><svg width="18" height="18">
-                <use href="#i-down" />
-              </svg><span>Download APK</span></a>
-            <div class="qr"><button class="qr-btn" id="qrOpen" type="button" aria-label="Enlarge QR code"><img
-                  src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="104"
-                  height="104"></button><span>Scan to Download</span></div>
+            <a class="btn btn-gold btn-lg" href="assets/MAIZENEX.apk" download>
+              <i class="bi bi-download"></i>
+              <span>Download APK</span>
+            </a>
+
+            <div class="qr">
+              <button class="qr-btn" id="qrOpen" type="button" aria-label="Enlarge QR code">
+                <img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="104" height="104">
+              </button>
+              <span>Scan to Download</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- About Section -->
     <section class="about" id="about">
       <div class="wrap">
         <h2>About MaizeNex</h2>
-        <p class="lead">MaizeNex brings essential agricultural information and useful farming tools into one accessible
+
+        <p class="lead">
+          MaizeNex brings essential agricultural information and useful farming tools into one accessible
           platform. It includes weather updates, educational articles, a community feed, and historical records,
           allowing farmers to explore relevant resources, share experiences, and review their previous crop assessments.
         </p>
       </div>
     </section>
 
+    <!-- Features Section -->
     <section class="features" id="features">
       <div class="wrap">
         <h2>Features &amp; Benefits</h2>
+
         <ul class="fl">
-          <li><span class="ico"><svg>
-                <use href="#i-search" />
-              </svg></span><span>Nutrient Deficiency Detection &amp; Classification</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-bars" />
-              </svg></span><span>Severity Level Assessment</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-flask" />
-              </svg></span><span>Fertilizer Recommendations &amp; Field Assessment</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-leaf" />
-              </svg></span><span>Nutrient Management Guidance</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-sun" />
-              </svg></span><span>Weather Forecast Updates</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-book" />
-              </svg></span><span>Agricultural Facts &amp; Articles</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-users" />
-              </svg></span><span>Community Feed</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-clock" />
-              </svg></span><span>Analysis &amp; Assessment History</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-globe" />
-              </svg></span><span>English &amp; Filipino Language Support</span></li>
-          <li><span class="ico"><svg>
-                <use href="#i-help" />
-              </svg></span><span>Help Center</span></li>
+          <li>
+            <span class="ico"><i class="bi bi-search"></i></span>
+            <span>Nutrient Deficiency Detection &amp; Classification</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-bar-chart"></i></span>
+            <span>Severity Level Assessment</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-clipboard-data"></i></span>
+            <span>Fertilizer Recommendations &amp; Field Assessment</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-moisture"></i></span>
+            <span>Nutrient Management Guidance</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-cloud-sun"></i></span>
+            <span>Weather Forecast Updates</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-book"></i></span>
+            <span>Agricultural Facts &amp; Articles</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-people"></i></span>
+            <span>Community Feed</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-clock"></i></span>
+            <span>Analysis &amp; Assessment History</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-globe"></i></span>
+            <span>English &amp; Filipino Language Support</span>
+          </li>
+
+          <li>
+            <span class="ico"><i class="bi bi-question-circle"></i></span>
+            <span>Help Center</span>
+          </li>
         </ul>
       </div>
     </section>
 
+    <!-- How It Works -->
     <section class="how" id="how">
       <div class="wrap">
         <h2>How It Works</h2>
+
         <ol class="steps">
           <li class="step">
-            <div class="ico"><span class="n">1</span><svg>
-                <use href="#i-clip" />
-              </svg></div>
+            <div class="ico">
+              <span class="n">1</span>
+              <i class="bi bi-clipboard"></i>
+            </div>
             <p>Answer the field assessment.</p>
           </li>
+
           <li class="step">
-            <div class="ico"><span class="n">2</span><svg>
-                <use href="#i-cam" />
-              </svg></div>
+            <div class="ico">
+              <span class="n">2</span>
+              <i class="bi bi-camera"></i>
+            </div>
             <p>Capture a corn leaf image.</p>
           </li>
+
           <li class="step">
-            <div class="ico"><span class="n">3</span><svg>
-                <use href="#i-search" />
-              </svg></div>
+            <div class="ico">
+              <span class="n">3</span>
+              <i class="bi bi-search"></i>
+            </div>
             <p>View the nutrient deficiency and severity level.</p>
           </li>
+
           <li class="step">
-            <div class="ico"><span class="n">4</span><svg>
-                <use href="#i-flask" />
-              </svg></div>
+            <div class="ico">
+              <span class="n">4</span>
+              <i class="bi bi-moisture"></i>
+            </div>
             <p>Get the fertilizer recommendation and nutrient management guidance.</p>
           </li>
         </ol>
       </div>
     </section>
 
+    <!-- Application Preview -->
     <section class="prev" id="preview">
       <div class="wrap">
+
         <div>
           <h2>Application Preview</h2>
-          <p class="lead">A closer look at MaizeNex’s features and easy-to-use interface.</p>
+          <p class="lead">
+            A closer look at MaizeNex’s features and easy-to-use interface.
+          </p>
           <a class="btn btn-line" href="#features">Explore Features</a>
         </div>
+
         <div class="phones" tabindex="0" aria-label="App screenshots">
+
           <figure class="phone">
             <div class="screen">
-              <div class="sky"><svg viewBox="0 0 64 64">
-                  <use href="#logo" />
-                </svg></div><img class="shot" src="assets/screenshots/home page.png" alt="MaizeNex app screenshot 1"
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/home page.png" alt="MaizeNex home page screenshot"
                 loading="lazy" onerror="this.remove()">
             </div>
           </figure>
+
           <figure class="phone">
             <div class="screen">
-              <div class="sky"><svg viewBox="0 0 64 64">
-                  <use href="#logo" />
-                </svg></div><img class="shot" src="assets/screenshots/scanner new assessment page.png"
-                alt="MaizeNex app screenshot 2" loading="lazy" onerror="this.remove()">
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/scanner new assessment page.png"
+                alt="MaizeNex scanner assessment screenshot" loading="lazy" onerror="this.remove()">
             </div>
           </figure>
+
           <figure class="phone">
             <div class="screen">
-              <div class="sky"><svg viewBox="0 0 64 64">
-                  <use href="#logo" />
-                </svg></div><img class="shot" src="assets/screenshots/camera scanner.png"
-                alt="MaizeNex app screenshot 3" loading="lazy" onerror="this.remove()">
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/camera scanner.png" alt="MaizeNex camera scanner screenshot"
+                loading="lazy" onerror="this.remove()">
             </div>
           </figure>
+
           <figure class="phone">
             <div class="screen">
-              <div class="sky"><svg viewBox="0 0 64 64">
-                  <use href="#logo" />
-                </svg></div><img class="shot" src="assets/screenshots/assessment result 1.png"
-                alt="MaizeNex app screenshot 4" loading="lazy" onerror="this.remove()">
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/assessment result 1.png"
+                alt="MaizeNex assessment result screenshot 1" loading="lazy" onerror="this.remove()">
             </div>
           </figure>
+
           <figure class="phone">
             <div class="screen">
-              <div class="sky"><svg viewBox="0 0 64 64">
-                  <use href="#logo" />
-                </svg></div><img class="shot" src="assets/screenshots/assessment result 3.png"
-                alt="MaizeNex app screenshot 5" loading="lazy" onerror="this.remove()">
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/assessment result 3.png"
+                alt="MaizeNex assessment result screenshot 2" loading="lazy" onerror="this.remove()">
             </div>
           </figure>
+
         </div>
       </div>
     </section>
 
+    <!-- Download CTA -->
     <section class="cta" id="download">
       <div class="wrap">
         <div class="band">
+
           <div>
             <h2>Download MaizeNex Today!</h2>
             <p>Start making smarter decisions for your corn crops.</p>
           </div>
+
           <div class="acts">
-            <a class="btn btn-green btn-lg" href="assets/MAIZENEX.apk" download><svg width="18" height="18">
-                <use href="#i-down" />
-              </svg><span>Download APK</span></a>
+            <a class="btn btn-green btn-lg" href="assets/MAIZENEX.apk" download>
+              <i class="bi bi-download"></i>
+              <span>Download APK</span>
+            </a>
           </div>
+
         </div>
       </div>
     </section>
 
+    <!-- FAQ -->
     <section id="faq" style="padding-bottom:0">
       <div class="wrap faq">
+
         <h2>Frequently Asked Questions</h2>
+
         <details>
           <summary>What is MaizeNex?</summary>
-          <p>MaizeNex is a mobile decision support system for corn farmers. It identifies nutrient deficiencies from
+          <p>
+            MaizeNex is a mobile decision support system for corn farmers. It identifies nutrient deficiencies from
             photos of corn leaves, rates how severe they are, and gives fertilizer recommendations and nutrient
             management guidance for your field. It also includes weather forecast updates, agricultural facts and
-            articles, a community feed, and a history of your past analyses and assessments.</p>
+            articles, a community feed, and a history of your past analyses and assessments.
+          </p>
         </details>
+
         <details>
           <summary>Who can use the application?</summary>
-          <p>MaizeNex is made for corn farmers who want to check the condition of their crops and decide how to
+          <p>
+            MaizeNex is made for corn farmers who want to check the condition of their crops and decide how to
             fertilize them. It works in English and Filipino, and you can install it on an Android phone using the APK
-            download or the QR code.</p>
+            download or the QR code.
+          </p>
         </details>
+
         <details>
           <summary>How does nutrient deficiency detection work?</summary>
-          <p>First, you answer the field assessment questions. Next, you capture a photo of a corn leaf with your
+          <p>
+            First, you answer the field assessment questions. Next, you capture a photo of a corn leaf with your
             phone's camera. MaizeNex then analyzes the image, classifies the nutrient deficiency, and shows its severity
             level. After that, you get fertilizer recommendations and nutrient management guidance. The result is saved
-            in your analysis and assessment history, so you can review it later.</p>
+            in your analysis and assessment history, so you can review it later.
+          </p>
         </details>
+
       </div>
     </section>
+
   </main>
 
+  <!-- Footer -->
   <footer class="foot" id="contact">
     <div class="wrap">
+
       <div class="foot-top">
+
         <div class="foot-brand">
-          <a href="#home" class="brand" aria-label="MaizeNex"><img class="brand-img" src="assets/full_logo.png"
-              alt="MaizeNex" width="180" height="44" loading="lazy"
-              onerror="this.parentNode.classList.add('nologo');this.remove()"><span class="brand-fallback"><svg>
-                <use href="#logo" />
-              </svg>MaizeNex</span></a>
+          <a href="#home" class="brand" aria-label="MaizeNex">
+            <img class="brand-img" src="assets/full_logo.png" alt="MaizeNex" width="180" height="44" loading="lazy"
+              onerror="this.parentNode.classList.add('nologo');this.remove()">
+
+            <span class="brand-fallback">
+              <i class="bi bi-flower1"></i>
+              MaizeNex
+            </span>
+          </a>
+
           <p>Healthier maize. Stronger harvest.</p>
         </div>
+
         <nav aria-label="Footer">
           <h3>Quick Links</h3>
+
           <ul class="foot-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -344,39 +373,55 @@
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </nav>
+
         <div class="foot-contact">
           <h3>Contact Us</h3>
           <p>Have questions or feedback? Reach out to us!</p>
+
           <ul class="foot-contact-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="M3 7l9 6 9-6" />
-              </svg><a href="mailto:maizenextech@gmail.com">maizenextech@gmail.com</a></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round">
-                <path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z" />
-                <circle cx="12" cy="10" r="2.5" />
-              </svg>Padre Garcia, Batangas</li>
+            <li>
+              <i class="bi bi-envelope"></i>
+              <a href="mailto:maizenextech@gmail.com">maizenextech@gmail.com</a>
+            </li>
+
+            <li>
+              <i class="bi bi-geo-alt"></i>
+              Padre Garcia, Batangas
+            </li>
           </ul>
         </div>
+
       </div>
+
       <div class="foot-bottom">
         <span>© 2026 MaizeNex. All rights reserved.</span>
       </div>
+
     </div>
   </footer>
 
+  <!-- QR Code Modal -->
   <dialog class="qr-modal" id="qrModal" aria-labelledby="qrTitle">
-  <div class="qr-box">
-    <button class="qr-close" type="button" aria-label="Close">&times;</button>
-    <h2 id="qrTitle">Scan to download</h2>
-    <div class="qr-frame"><img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="300" height="300"></div>
-    <p>Point your phone camera at the code to download MaizeNex.</p>
-  </div>
-</dialog>
 
+    <div class="qr-box">
+      <button class="qr-close" type="button" aria-label="Close">
+        &times;
+      </button>
+
+      <h2 id="qrTitle">Scan to download</h2>
+
+      <div class="qr-frame">
+        <img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="300" height="300">
+      </div>
+
+      <p>Point your phone camera at the code to download MaizeNex.</p>
+    </div>
+
+  </dialog>
+
+  <!-- JavaScript -->
   <script src="js/main.js"></script>
+
 </body>
 
 </html>
