@@ -364,17 +364,16 @@ header.scrolled {
   gap: 14px;
   font-size: .85rem;
   color: rgba(255,255,255,.8);
-  max-width: 150px;
+  max-width: 200px;
   line-height: 1.3;
 }
 
-.qr svg {
-  width: 76px;
-  height: 76px;
+.qr img {
+  width: 104px;
+  height: 104px;
   flex: none;
-  background: #fff;
-  padding: 6px;
   border-radius: 12px;
+  background: #fff;
 }
 
 .phone {

@@ -10,20 +10,6 @@ const secs=["home","about","features","how","faq","contact"].map(id=>document.ge
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
 secs.forEach(s=>s&&io.observe(s));
 
-/* Decorative QR placeholder (replace with your real Play Store QR code) */
-(function(){
-  const q=document.getElementById("qr"),N=21;let s=7,h="";
-  const rnd=()=>(s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff;
-  const finder=(x,y)=>(x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12);
-  for(let y=0;y<N;y++)for(let x=0;x<N;x++){
-    let on;
-    if(finder(x,y)){const fx=x>12?x-14:x,fy=y>12?y-14:y;on=fx<7&&fy<7&&(fx===0||fx===6||fy===0||fy===6||(fx>1&&fx<5&&fy>1&&fy<5))}
-    else on=rnd()>.5;
-    if(on)h+=`<rect x="${x}" y="${y}" width="1" height="1" fill="#0a2013"/>`;
-  }
-  q.innerHTML=h;
-})();
-
 /* Pause the hero video for people who prefer reduced motion */
 const hv=document.querySelector(".hero-video video");
 if(hv&&still){hv.removeAttribute("autoplay");hv.pause()}
