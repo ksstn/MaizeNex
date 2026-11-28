@@ -389,8 +389,9 @@ header.scrolled {
 }
 
 .qr-btn:hover {
-  transform: scale(1.07);
-  box-shadow: 0 12px 28px -10px rgba(0,0,0,.6);
+    transform: scale(1.15) !important;
+    outline: 3px solid red !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5) !important;
 }
 
 .qr-modal {
