@@ -114,7 +114,7 @@
         <a href="#contact">Contact</a>
       </nav>
       <div class="tools">
-        <a class="btn btn-gold"  href="assets/MAIZENEX.apk" download><svg width="18" height="18">
+        <a class="btn btn-gold" href="assets/MAIZENEX.apk" download><svg width="18" height="18">
             <use href="#i-down" />
           </svg><span>Download App</span></a>
         <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"
@@ -140,7 +140,9 @@
             <a class="btn btn-gold btn-lg" href="assets/MAIZENEX.apk" download><svg width="18" height="18">
                 <use href="#i-down" />
               </svg><span>Download APK</span></a>
-<div class="qr"><img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="104" height="104"><span>Scan to Download</span></div>
+            <div class="qr"><button class="qr-btn" id="qrOpen" type="button" aria-label="Enlarge QR code"><img
+                  src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="104"
+                  height="104"></button><span>Scan to Download</span></div>
           </div>
         </div>
       </div>
@@ -364,6 +366,15 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="qr-modal" id="qrModal" aria-labelledby="qrTitle">
+  <div class="qr-box">
+    <button class="qr-close" type="button" aria-label="Close">&times;</button>
+    <h2 id="qrTitle">Scan to download</h2>
+    <div class="qr-frame"><img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="300" height="300"></div>
+    <p>Point your phone camera at the code to download MaizeNex.</p>
+  </div>
+</dialog>
 
   <script src="js/main.js"></script>
 </body>

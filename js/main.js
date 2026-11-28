@@ -43,3 +43,24 @@ if(prevSection){
     bo.observe(prevSection);
   }else loadBg();
 }
+
+/* QR code: click to enlarge */
+const qrModal=document.getElementById("qrModal"),qrOpen=document.getElementById("qrOpen");
+if(qrModal&&qrOpen&&qrModal.showModal){
+  const closeQr=()=>{
+    if(!qrModal.open||qrModal.classList.contains("closing"))return;
+    if(still){qrModal.close();return}
+    const done=e=>{
+      if(e.target!==qrModal)return;
+      qrModal.removeEventListener("animationend",done);
+      qrModal.classList.remove("closing");
+      qrModal.close();
+    };
+    qrModal.addEventListener("animationend",done);
+    qrModal.classList.add("closing");
+  };
+  qrOpen.addEventListener("click",()=>qrModal.showModal());
+  qrModal.querySelector(".qr-close").addEventListener("click",closeQr);
+  qrModal.addEventListener("click",e=>{if(e.target===qrModal)closeQr()});
+  qrModal.addEventListener("cancel",e=>{e.preventDefault();closeQr()});
+}

@@ -376,6 +376,165 @@ header.scrolled {
   background: #fff;
 }
 
+/* QR code: click to enlarge */
+.qr-btn {
+  display: block;
+  flex: none;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  cursor: zoom-in;
+  transition: transform .25s ease,box-shadow .25s ease;
+}
+
+.qr-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 12px 28px -10px rgba(0,0,0,.6);
+}
+
+.qr-modal {
+  width: min(92vw,400px);
+  padding: 0;
+  border: 0;
+  border-radius: 24px;
+  background: #fff;
+  color: var(--ink);
+  text-align: center;
+  box-shadow: 0 30px 80px -20px rgba(0,0,0,.6);
+}
+
+.qr-modal::backdrop {
+  background: rgba(6,19,11,.74);
+  backdrop-filter: blur(6px);
+}
+
+.qr-modal[open] {
+  animation: qr-pop .45s cubic-bezier(.2,.8,.2,1);
+}
+
+.qr-modal[open]::backdrop {
+  animation: qr-fade .3s ease;
+}
+
+.qr-modal.closing {
+  animation: qr-out .25s ease forwards;
+}
+
+.qr-modal.closing::backdrop {
+  animation: qr-fade-out .25s ease forwards;
+}
+
+.qr-box {
+  position: relative;
+  padding: 36px 32px 28px;
+}
+
+.qr-modal h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.qr-modal p {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.qr-frame {
+  position: relative;
+  width: min(100%,300px);
+  margin: 0 auto;
+}
+
+.qr-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.qr-frame::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gold);
+  box-shadow: 0 0 14px var(--gold);
+  opacity: 0;
+  animation: qr-scan 1.2s ease-in-out .45s 1 forwards;
+}
+
+.qr-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--sage);
+  color: var(--g900);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s ease,transform .2s ease;
+}
+
+.qr-close:hover {
+  background: var(--gold);
+  transform: rotate(90deg);
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@keyframes qr-pop {
+  from {
+    opacity: 0;
+    transform: scale(.55) translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes qr-out {
+  to {
+    opacity: 0;
+    transform: scale(.85) translateY(10px);
+  }
+}
+
+@keyframes qr-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes qr-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes qr-scan {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+  90% {
+    top: calc(100% - 3px);
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 3px);
+    opacity: 0;
+  }
+}
+
 .phone {
   width: 270px;
   aspect-ratio: 9/18.6;
