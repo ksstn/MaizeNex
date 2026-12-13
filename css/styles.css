@@ -1,4 +1,3 @@
-
 :root {
   --g950: #0a2013;
   --g900: #0f301b;
@@ -380,6 +379,17 @@ header.scrolled {
   background: #fff;
 }
 
+.qr-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.qr-size {
+  font-size: .78rem;
+  color: rgba(255, 255, 255, .6);
+}
+
 .qr-btn {
   display: block;
   flex: none;
@@ -567,19 +577,23 @@ html:has(dialog[open]) {
   margin-bottom: 56px;
 }
 
+.fl-layout {
+  display: grid;
+  grid-template-columns: 1fr 270px 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
 .fl {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 20px;
+  gap: 14px;
 }
 
 .fl li {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  text-align: center;
-  gap: 18px;
-  padding: 32px 18px;
+  gap: 16px;
+  padding: 16px 20px;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -590,9 +604,15 @@ html:has(dialog[open]) {
 }
 
 .fl li:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
   border-color: var(--g600);
   box-shadow: 0 18px 34px -18px rgba(15, 48, 27, .45);
+}
+
+/* Left column mirrors the right: icon on the outer edge, text toward the phone */
+.fl-left li {
+  flex-direction: row-reverse;
+  text-align: right;
 }
 
 .ico {
@@ -611,13 +631,18 @@ html:has(dialog[open]) {
 }
 
 .features .ico {
-  width: 64px;
-  height: 64px;
+  width: 52px;
+  height: 52px;
   background: var(--sage);
 }
 
 .features .ico .bi {
-  font-size: 26px;
+  font-size: 22px;
+}
+
+.fl-phone {
+  width: 270px;
+  box-shadow: 0 40px 70px -20px rgba(15, 48, 27, .55), inset 0 0 0 2px #3b4a40;
 }
 
 /* How It Works */
@@ -1098,20 +1123,25 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .fl {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
+  .fl-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
   }
 
-  .fl li {
+  .fl-phone {
+    grid-column: 1 / -1;
+    order: -1;
+    justify-self: center;
+    margin-bottom: 12px;
+  }
+
+  .fl-left li {
     flex-direction: row;
     text-align: left;
-    padding: 20px 22px;
   }
 
-  .features .ico {
-    width: 56px;
-    height: 56px;
+  .dev {
+    flex-basis: calc((100% - 40px) / 3);
   }
 }
 
@@ -1163,8 +1193,18 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .fl {
+  .fl-layout {
     grid-template-columns: 1fr;
+  }
+
+  .dev {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 360px) {
+  .dev {
+    flex-basis: 100%;
   }
 }
 

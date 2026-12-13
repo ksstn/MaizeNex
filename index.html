@@ -93,7 +93,10 @@
               <button class="qr-btn" id="qrOpen" type="button" aria-label="Enlarge QR code">
                 <img src="assets/qr.png" alt="QR code to download the MaizeNex APK" width="104" height="104">
               </button>
-              <span>Scan to Download</span>
+              <div class="qr-text">
+                <span>Scan to Download</span>
+                <small class="qr-size" id="apkSize">APK · 25 MB</small>
+              </div>
             </div>
           </div>
         </div>
@@ -118,57 +121,73 @@
       <div class="wrap">
         <h2>Features &amp; Benefits</h2>
 
-        <ul class="fl">
-          <li>
-            <span class="ico"><i class="bi bi-search"></i></span>
-            <span>Nutrient Deficiency Detection &amp; Classification</span>
-          </li>
+        <div class="fl-layout">
 
-          <li>
-            <span class="ico"><i class="bi bi-bar-chart"></i></span>
-            <span>Severity Level Assessment</span>
-          </li>
+          <ul class="fl fl-left">
+            <li>
+              <span class="ico"><i class="bi bi-search"></i></span>
+              <span>Nutrient Deficiency Detection &amp; Classification</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-clipboard-data"></i></span>
-            <span>Fertilizer Recommendations &amp; Field Assessment</span>
-          </li>
+            <li>
+              <span class="ico"><i class="bi bi-bar-chart"></i></span>
+              <span>Severity Level Assessment</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-moisture"></i></span>
-            <span>Nutrient Management Guidance</span>
-          </li>
+            <li>
+              <span class="ico"><i class="bi bi-clipboard-data"></i></span>
+              <span>Fertilizer Recommendations &amp; Field Assessment</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-cloud-sun"></i></span>
-            <span>Weather Forecast Updates</span>
-          </li>
+            <li>
+              <span class="ico"><i class="bi bi-moisture"></i></span>
+              <span>Nutrient Management Guidance</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-book"></i></span>
-            <span>Agricultural Facts &amp; Articles</span>
-          </li>
+            <li>
+              <span class="ico"><i class="bi bi-cloud-sun"></i></span>
+              <span>Weather Forecast Updates</span>
+            </li>
+          </ul>
 
-          <li>
-            <span class="ico"><i class="bi bi-people"></i></span>
-            <span>Community Feed</span>
-          </li>
+          <figure class="phone fl-phone">
+            <div class="screen">
+              <div class="sky">
+                <i class="bi bi-flower1"></i>
+              </div>
+              <img class="shot" src="assets/screenshots/Landing page.png" alt="MaizeNex landing page screenshot"
+                loading="lazy" onerror="this.remove()">
+            </div>
+          </figure>
 
-          <li>
-            <span class="ico"><i class="bi bi-clock"></i></span>
-            <span>Analysis &amp; Assessment History</span>
-          </li>
+          <ul class="fl fl-right">
+            <li>
+              <span class="ico"><i class="bi bi-book"></i></span>
+              <span>Agricultural Facts &amp; Articles</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-globe"></i></span>
-            <span>English &amp; Filipino Language Support</span>
-          </li>
+            <li>
+              <span class="ico"><i class="bi bi-people"></i></span>
+              <span>Community Feed</span>
+            </li>
 
-          <li>
-            <span class="ico"><i class="bi bi-question-circle"></i></span>
-            <span>Help Center</span>
-          </li>
-        </ul>
+            <li>
+              <span class="ico"><i class="bi bi-clock"></i></span>
+              <span>Analysis &amp; Assessment History</span>
+            </li>
+
+            <li>
+              <span class="ico"><i class="bi bi-globe"></i></span>
+              <span>English &amp; Filipino Language Support</span>
+            </li>
+
+            <li>
+              <span class="ico"><i class="bi bi-question-circle"></i></span>
+              <span>Help Center</span>
+            </li>
+          </ul>
+
+        </div>
       </div>
     </section>
 
@@ -292,7 +311,7 @@
           </div>
 
           <div class="acts">
-            <a class="btn btn-green btn-lg" href="assets/MAIZENEX.apk" download>
+            <a class="btn btn-green btn-lg" href="assets/NEW MAIZENEX.apk" download>
               <i class="bi bi-download"></i>
               <span>Download APK</span>
             </a>

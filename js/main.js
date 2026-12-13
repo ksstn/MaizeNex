@@ -10,6 +10,17 @@ const secs=["home","about","features","how","faq","contact"].map(id=>document.ge
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
 secs.forEach(s=>s&&io.observe(s));
 
+/* Show the real APK file size */
+const apkSize=document.getElementById("apkSize");
+if(apkSize){
+  fetch("assets/MAIZENEX.apk",{method:"HEAD"})
+    .then(r=>{
+      const b=+r.headers.get("content-length");
+      if(b)apkSize.textContent="APK · "+(b/1048576).toFixed(1)+" MB";
+    })
+    .catch(()=>{});
+}
+
 /* Pause the hero video for people who prefer reduced motion */
 const hv=document.querySelector(".hero-video video");
 if(hv&&still){hv.removeAttribute("autoplay");hv.pause()}
