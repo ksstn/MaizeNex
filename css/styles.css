@@ -1208,7 +1208,7 @@ footer {
   }
 }
 
-/* Accessibility */
+/* Accessibility  */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

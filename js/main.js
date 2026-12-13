@@ -10,7 +10,7 @@ const secs=["home","about","features","how","faq","contact"].map(id=>document.ge
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
 secs.forEach(s=>s&&io.observe(s));
 
-/* Show the real APK file size */
+/* Show the real APK file size  */
 const apkSize=document.getElementById("apkSize");
 if(apkSize){
   fetch("assets/MAIZENEX.apk",{method:"HEAD"})

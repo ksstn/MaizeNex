@@ -57,6 +57,6 @@ Then open `http://localhost:8000` in a browser.
 
 Email: [maizenextech@gmail.com](mailto:maizenextech@gmail.com)
 
-## License
+## License 
 
 This project is licensed under the [Apache License 2.0](LICENSE).
